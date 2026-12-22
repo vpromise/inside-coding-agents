@@ -35,7 +35,7 @@
       "observed_at": "2026-08-10",
       "surface": "cli",
       "version": "docs-observation",
-      "freshness": "current",
+      "freshness": "stale",
       "docs_captured_at": "2026-08-10",
       "environment": {
         "os": "not-observed",
@@ -52,7 +52,7 @@
       "observed_at": "2026-08-10",
       "surface": "cli",
       "version": "source@89a335e",
-      "freshness": "current",
+      "freshness": "stale",
       "docs_captured_at": "2026-08-10",
       "source_ref": {
         "repository": "https://github.com/openai/codex",
@@ -86,7 +86,7 @@
       "observed_at": "2026-08-10",
       "surface": "server",
       "version": "source@89a335e",
-      "freshness": "current",
+      "freshness": "stale",
       "source_ref": {
         "repository": "https://github.com/openai/codex",
         "commit": "89a335ed50258dc9dc5b3d7f410db61b431244f9",

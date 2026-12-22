@@ -26,7 +26,7 @@
       "observed_at": "2026-08-10",
       "surface": "sdk",
       "version": "0.1.0",
-      "freshness": "current",
+      "freshness": "stale",
       "environment": {
         "os": "temporary fixture workspace",
         "runtime": "Python 3.11+ standard library",

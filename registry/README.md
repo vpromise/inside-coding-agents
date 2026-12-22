@@ -28,3 +28,10 @@ python3 scripts/validate_registry.py
 ```
 
 The validator checks JSON Schema, graph references, snapshot and evidence consistency, source commit permalinks, bilingual coverage, fixture and scenario digests, experiment outputs, trace provenance, deterministic fingerprints, and repository-relative Markdown links.
+
+Coverage tier and freshness are separate: Tier B records reviewed, version-pinned
+evidence, including snapshots explicitly marked `needs-review` or `stale`. It
+does not assert that those observations describe a current product. Historical
+snapshots alone do not qualify; Tier A still requires reviewed current evidence.
+The weekly freshness gate rejects overdue `current` declarations; only genuine
+re-observation can justify updating the observation date or restoring `current`.

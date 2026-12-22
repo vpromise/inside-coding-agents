@@ -35,6 +35,14 @@ class FreshnessTests(unittest.TestCase):
         self.assertEqual(result.computed_state, "stale")
         self.assertIn("declared current", result.violation or "")
 
+    def test_declared_stale_passes_without_changing_observation_date(self) -> None:
+        result = assess_snapshot(
+            "example", self.snapshot(freshness="stale"), as_of=date(2026, 11, 9),
+        )
+        self.assertEqual(result.computed_state, "stale")
+        self.assertEqual(result.observed_at, "2026-08-10")
+        self.assertIsNone(result.violation)
+
     def test_manual_warning_is_preserved_inside_window(self) -> None:
         result = assess_snapshot(
             "example",

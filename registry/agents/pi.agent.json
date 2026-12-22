@@ -35,7 +35,7 @@
       "observed_at": "2026-08-10",
       "surface": "cli",
       "version": "0.84.1@936aff0",
-      "freshness": "current",
+      "freshness": "stale",
       "docs_captured_at": "2026-08-10",
       "source_ref": {
         "repository": "https://github.com/earendil-works/pi",
@@ -66,7 +66,7 @@
       "observed_at": "2026-08-10",
       "surface": "server",
       "version": "0.84.1@936aff0",
-      "freshness": "current",
+      "freshness": "stale",
       "docs_captured_at": "2026-08-10",
       "source_ref": {
         "repository": "https://github.com/earendil-works/pi",

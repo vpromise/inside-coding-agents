@@ -1475,7 +1475,7 @@
           "observed_at": "2026-08-10",
           "surface": "cli",
           "version": "2.1.226-docs-boundary",
-          "freshness": "current",
+          "freshness": "stale",
           "docs_captured_at": "2026-08-10",
           "environment": {
             "os": "not-executed",
@@ -1545,7 +1545,7 @@
           "observed_at": "2026-08-10",
           "surface": "cli",
           "version": "docs-observation",
-          "freshness": "current",
+          "freshness": "stale",
           "docs_captured_at": "2026-08-10",
           "environment": {
             "os": "not-observed",
@@ -1566,7 +1566,7 @@
           "observed_at": "2026-08-10",
           "surface": "cli",
           "version": "source@89a335e",
-          "freshness": "current",
+          "freshness": "stale",
           "docs_captured_at": "2026-08-10",
           "source_ref": {
             "repository": "https://github.com/openai/codex",
@@ -1604,7 +1604,7 @@
           "observed_at": "2026-08-10",
           "surface": "server",
           "version": "source@89a335e",
-          "freshness": "current",
+          "freshness": "stale",
           "source_ref": {
             "repository": "https://github.com/openai/codex",
             "commit": "89a335ed50258dc9dc5b3d7f410db61b431244f9",
@@ -1688,7 +1688,7 @@
           "observed_at": "2026-08-10",
           "surface": "cli",
           "version": "1.0.0@75e73f3",
-          "freshness": "current",
+          "freshness": "stale",
           "docs_captured_at": "2026-08-10",
           "source_ref": {
             "repository": "https://github.com/xai-org/grok-build",
@@ -1789,7 +1789,7 @@
           "observed_at": "2026-08-10",
           "surface": "cli",
           "version": "1.18.16@941e71d",
-          "freshness": "current",
+          "freshness": "stale",
           "docs_captured_at": "2026-08-10",
           "source_ref": {
             "repository": "https://github.com/anomalyco/opencode",
@@ -1884,7 +1884,7 @@
           "observed_at": "2026-08-10",
           "surface": "cli",
           "version": "0.84.1@936aff0",
-          "freshness": "current",
+          "freshness": "stale",
           "docs_captured_at": "2026-08-10",
           "source_ref": {
             "repository": "https://github.com/earendil-works/pi",
@@ -1919,7 +1919,7 @@
           "observed_at": "2026-08-10",
           "surface": "server",
           "version": "0.84.1@936aff0",
-          "freshness": "current",
+          "freshness": "stale",
           "docs_captured_at": "2026-08-10",
           "source_ref": {
             "repository": "https://github.com/earendil-works/pi",
@@ -2008,7 +2008,7 @@
           "observed_at": "2026-08-10",
           "surface": "cli",
           "version": "1.22.0@6376bd4",
-          "freshness": "current",
+          "freshness": "stale",
           "docs_captured_at": "2026-08-10",
           "source_ref": {
             "repository": "https://github.com/esengine/DeepSeek-Reasonix",
@@ -2049,7 +2049,7 @@
           "observed_at": "2026-08-10",
           "surface": "acp",
           "version": "1.22.0@6376bd4",
-          "freshness": "current",
+          "freshness": "stale",
           "docs_captured_at": "2026-08-10",
           "source_ref": {
             "repository": "https://github.com/esengine/DeepSeek-Reasonix",
@@ -2121,7 +2121,7 @@
           "observed_at": "2026-08-10",
           "surface": "sdk",
           "version": "0.1.0",
-          "freshness": "current",
+          "freshness": "stale",
           "environment": {
             "os": "temporary fixture workspace",
             "runtime": "Python 3.11+ standard library",
