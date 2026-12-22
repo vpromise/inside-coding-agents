@@ -35,7 +35,7 @@
       "observed_at": "2026-08-10",
       "surface": "cli",
       "version": "2.1.226-docs-boundary",
-      "freshness": "current",
+      "freshness": "stale",
       "docs_captured_at": "2026-08-10",
       "environment": {
         "os": "not-executed",

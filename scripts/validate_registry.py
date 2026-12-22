@@ -11,6 +11,8 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
+from coverage_policy import coverage_snapshot_ids
+
 try:
     from jsonschema import Draft202012Validator, FormatChecker
 except ImportError:
@@ -497,25 +499,22 @@ required_tier_a_categories = {
     "observability",
 }
 for agent_id, agent in agents.items():
-    current_snapshot_ids = {
-        snapshot.get("id")
-        for snapshot in agent.get("snapshots", [])
-        if snapshot.get("freshness") == "current"
-    }
-    current_claims = [
+    eligible_snapshot_ids = coverage_snapshot_ids(agent)
+    coverage_claims = [
         claim
         for claim in claims.values()
         if claim.get("agent_id") == agent_id
-        and claim.get("snapshot_id") in current_snapshot_ids
+        and claim.get("snapshot_id") in eligible_snapshot_ids
         and claim.get("status") == "reviewed"
     ]
-    if agent.get("coverage_tier") in {"A", "B"} and not current_claims:
-        ERRORS.append(f"Tier {agent.get('coverage_tier')} agent {agent_id} has no reviewed current claim")
+    if agent.get("coverage_tier") in {"A", "B"} and not coverage_claims:
+        qualifier = "current" if agent.get("coverage_tier") == "A" else "non-historical"
+        ERRORS.append(f"Tier {agent.get('coverage_tier')} agent {agent_id} has no reviewed {qualifier} claim")
     if agent.get("coverage_tier") != "A":
         continue
     categories = {
         mechanisms[claim["mechanism_id"]]["category"]
-        for claim in current_claims
+        for claim in coverage_claims
         if claim.get("mechanism_id") in mechanisms
     }
     missing_categories = sorted(required_tier_a_categories - categories)
@@ -525,7 +524,7 @@ for agent_id, agent in agents.items():
         ERRORS.append(f"Tier A agent {agent_id} has no pinned source snapshot")
     reproduced = [
         evidence
-        for claim in current_claims
+        for claim in coverage_claims
         for evidence in claim.get("evidence", [])
         if evidence.get("type") == "reproduced"
         and evidence.get("experiment_id") in experiments

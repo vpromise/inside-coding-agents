@@ -35,7 +35,7 @@
       "observed_at": "2026-08-10",
       "surface": "cli",
       "version": "1.22.0@6376bd4",
-      "freshness": "current",
+      "freshness": "stale",
       "docs_captured_at": "2026-08-10",
       "source_ref": {
         "repository": "https://github.com/esengine/DeepSeek-Reasonix",
@@ -72,7 +72,7 @@
       "observed_at": "2026-08-10",
       "surface": "acp",
       "version": "1.22.0@6376bd4",
-      "freshness": "current",
+      "freshness": "stale",
       "docs_captured_at": "2026-08-10",
       "source_ref": {
         "repository": "https://github.com/esengine/DeepSeek-Reasonix",

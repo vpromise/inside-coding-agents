@@ -14,11 +14,16 @@ import jsxA11y from "eslint-plugin-jsx-a11y";
 const require = createRequire(import.meta.url);
 
 test("minimatch bounds optimized glob expansion", () => {
+  const options = { optimizationLevel: 2, braceExpandMax: 8 };
+  const bounded = new Minimatch("**/../a/".repeat(3) + "end", options);
+  assert.ok(bounded.globParts.length <= 8);
   for (const segments of [6, 8]) {
-    const matcher = new Minimatch("**/../a/".repeat(segments) + "end", {
-      optimizationLevel: 2, braceExpandMax: 8,
-    });
-    assert.ok(matcher.globParts.length <= 8);
+    // Patched minimatch rejects excessive parent-directory expansion instead
+    // of returning a truncated pattern set (which could silently mis-match).
+    assert.throws(
+      () => new Minimatch("**/../a/".repeat(segments) + "end", options),
+      { name: "RangeError", message: /too many patterns/ },
+    );
   }
   assert.equal(new Minimatch("src/**/*.tsx", { optimizationLevel: 2 }).match("src/app/page.tsx"), true);
 });
